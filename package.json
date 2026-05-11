@@ -1,0 +1,27 @@
+{
+  "name": "cmsc335-final",
+  "version": "1.0.0",
+  "description": "NASA Cosmic Gallery Application",
+  "main": "NasaSystem.js",
+  "scripts": {
+    "start": "node NasaSystem.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patrickstarh7/cmsc335-final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/patrickstarh7/cmsc335-final/issues"
+  },
+  "homepage": "https://github.com/patrickstarh7/cmsc335-final#readme"
+}

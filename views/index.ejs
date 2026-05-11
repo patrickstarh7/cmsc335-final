@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Cosmic Gallery</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <h1>COSMIC GALLERY</h1>
+        <div class="links">
+            <a href="/">Home</a>
+            <a href="/favorites">Favorites</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="search-container">
+            <form id="searchForm" class="search-form">
+                <div class="input-group">
+                    <label for="searchQuery">Search Query</label>
+                    <input type="text" id="searchQuery" placeholder="e.g. Apollo, Mars, Galaxy" required>
+                </div>
+                <div class="input-group">
+                    <label for="startDate">Start Year</label>
+                    <input type="number" id="startDate" min="1950" max="2026" placeholder="2000">
+                </div>
+                <div class="input-group">
+                    <label for="endDate">End Year</label>
+                    <input type="number" id="endDate" min="1950" max="2026" placeholder="2024">
+                </div>
+                <button type="submit">Search NASA</button>
+            </form>
+        </div>
+
+        <div class="gallery-wrapper" style="display: none;">
+            <div class="nav-arrow left" onclick="prevImage()">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+            </div>
+            
+            <div id="galleryContainer" class="gallery-container">
+                <!-- Cards will be injected here -->
+            </div>
+
+            <div class="nav-arrow right" onclick="nextImage()">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/client.js"></script>
+</body>
+</html>

@@ -1,2 +1,17 @@
 # cmsc335-final
-CMSC335 Final Project
+
+Submitted by: Patrick Hong (phong7)
+
+Group Members: Patrick Hong (phong7)
+
+App Description: Allow users to find NASA images between two dates and store/retrieve saved images.
+
+YouTube Video Link:
+
+APIs: NASA Image and Video Library (https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf)
+
+Contact Email: phong7@terpmail.umd.edu
+
+Deployed App Link:
+
+AI Use: Antigravity

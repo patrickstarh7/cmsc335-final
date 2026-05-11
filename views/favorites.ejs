@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cosmic Favorites</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <h1>COSMIC GALLERY</h1>
+        <div class="links">
+            <a href="/">Home</a>
+            <a href="/favorites">Favorites</a>
+        </div>
+    </nav>
+
+    <main>
+        <h2 style="margin-bottom: 2rem; border-bottom: 2px solid var(--glass-border); padding-bottom: 1rem;">Saved Missions & Discoveries</h2>
+        
+        <% if (favorites.length === 0) { %>
+            <div style="text-align: center; padding: 4rem; background: var(--glass-bg); border-radius: 1rem;">
+                <p style="color: var(--text-secondary);">Your collection is currently empty.</p>
+                <a href="/" style="color: var(--accent-color); text-decoration: none; font-weight: 600; display: block; margin-top: 1rem;">Go explore the universe</a>
+            </div>
+        <% } else { %>
+            <div class="favorites-grid">
+                <% favorites.forEach(item => { %>
+                    <div class="fav-card">
+                        <img src="<%= item.image_url %>" alt="<%= item.title %>">
+                        <div class="fav-card-content">
+                            <h3><%= item.title %></h3>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                                Captured: <%= new Date(item.date_created).getFullYear() %>
+                            </p>
+                            <button class="remove-btn" onclick="removeFavorite('<%= item._id %>')">Remove</button>
+                        </div>
+                    </div>
+                <% }); %>
+            </div>
+        <% } %>
+    </main>
+
+    <script src="/js/client.js"></script>
+</body>
+</html>
